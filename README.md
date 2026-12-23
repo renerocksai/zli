@@ -56,9 +56,9 @@ fantastic projects from the Zig community:
 -   [prajwalch/yazap](https://github.com/prajwalch/yazap) - The ultimate Zig library for seamless command line parsing. Effortlessly handles options, subcommands, and custom arguments with ease.
 -   [MasterQ32/zig-args](https://github.com/MasterQ32/zig-args) - Simple-to-use argument parser with struct-based config
 
-## Zig 0.17.0 and process initialization
+## Zig 0.17.1 and process initialization
 
-Use exact [Zig 0.17.0](https://ziglang.org/download/). The convenient entry point
+Use exact [Zig 0.17.1](https://ziglang.org/download/). The convenient entry point
 accepts the `std.process.Init` supplied to main:
 
 ```zig
